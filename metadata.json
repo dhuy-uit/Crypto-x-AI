@@ -1,0 +1,6 @@
+{
+  "name": "Crypto x AI",
+  "description": "Ứng dụng mã hóa và giải mã bảo mật tiên tiến tích hợp trí tuệ nhân tạo, hỗ trợ thuật toán Playfair và RSA.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
